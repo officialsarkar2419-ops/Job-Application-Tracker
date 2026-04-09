@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-left">
+                <span class="navbar-brand">
+                    <i class="icon-user"><img src="https://cdn-icons-png.flaticon.com/512/5580/5580956.png" alt=""></i>
+                    Job Application Tracker
+                </span>
+            </div>
+            <div class="navbar-right">
+                <a href=""> <img src="https://cdn-icons-png.flaticon.com/512/5449/5449107.png" alt=""> Dashboard </a>
+                <a href=""> <img src="https://www.kindpng.com/picc/m/184-1849060_transparent-analytics-icon-png-analytics-icon-png-png.png" alt=""> Analytics </a>
+                <a href=""> <img src="https://cdn-icons-png.flaticon.com/512/9815/9815472.png" alt=""> Profile </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        <h1>Dashboard</h1>
+        <button class="btn-primary">Add New Job</button>
+    </main>
+
+    <div class="status-container">
+        <div class="status-card applied">
+            <i class="icon"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3r6-4ozW4cbkxz6lH7n1xLqKtkRkCBZKzvQ&s" alt=""></i>
+            <div class="status-info">
+                <span class="status-title">Applied</span>
+                <span class="status-subtitle">Applied</span>
+            </div>
+            <span class="status-count">02</span>
+        </div>
+        <div class="status-card interview">
+            <i class="icon"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDfkG6F4daxkL28D0cjnnBY9SuvgoA-iDOwQ&s" alt=""></i>
+            <div class="status-info">
+                <span class="status-title">Interview</span>
+                <span class="status-subtitle">Interview</span>
+            </div>
+            <span class="status-count">02</span>
+        </div>
+        <div class="status-card rejected">
+            <i class="icon"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlhv-n_BHNP17Bxs9L9F74b1gwK1bu_CajhQ&s" alt=""></i>
+            <div class="status-info">
+                <span class="status-title">Rejected</span>
+                <span class="status-subtitle">Rejected</span>
+            </div>
+            <span class="status-count">01</span>
+        </div>
+    </div>
+
+    <!-- Table and Form side by side -->
+    <div class="table-form-wrapper">
+        <div class="table-container">
+            <h2>All Job Applications</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Position</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>LinkedIn</td>
+                        <td>Frontend Developer</td>
+                        <td><span class="status-applied">Applied</span></td>
+                        <td class="actions">
+                            <i class="edit-icon"><img src="https://cdn-icons-png.flaticon.com/512/4226/4226577.png" alt="edit"></i>
+                            <i class="delete-icon"><img src="https://cdn-icons-png.flaticon.com/512/6861/6861362.png" alt="delete"></i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Google</td>
+                        <td>Software Engineer</td>
+                        <td><span class="status-interview">Interview</span></td>
+                        <td class="actions">
+                            <i class="edit-icon"><img src="https://cdn-icons-png.flaticon.com/512/4226/4226577.png" alt="edit"></i>
+                            <i class="delete-icon"><img src="https://cdn-icons-png.flaticon.com/512/6861/6861362.png" alt="delete"></i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Amazon</td>
+                        <td>Web Developer</td>
+                        <td><span class="status-interview">Interview</span></td>
+                        <td class="actions">
+                            <i class="edit-icon"><img src="https://cdn-icons-png.flaticon.com/512/4226/4226577.png" alt="edit"></i>
+                            <i class="delete-icon"><img src="https://cdn-icons-png.flaticon.com/512/6861/6861362.png" alt="delete"></i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Flipkart</td>
+                        <td>Frontend Developer</td>
+                        <td><span class="status-rejected">Rejected</span></td>
+                        <td class="actions">
+                            <i class="edit-icon"><img src="https://cdn-icons-png.flaticon.com/512/4226/4226577.png" alt="edit"></i>
+                            <i class="delete-icon"><img src="https://cdn-icons-png.flaticon.com/512/6861/6861362.png" alt="delete"></i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Infosys</td>
+                        <td>Data Analyst</td>
+                        <td><span class="status-applied">Applied</span></td>
+                        <td class="actions">
+                            <i class="edit-icon"><img src="https://cdn-icons-png.flaticon.com/512/4226/4226577.png" alt="edit"></i>
+                            <i class="delete-icon"><img src="https://cdn-icons-png.flaticon.com/512/6861/6861362.png" alt="delete"></i>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="page-direction">
+                <button>Prev</button>
+                <span>1</span>
+                <button>Next</button>
+            </div>
+        </div>
+
+        <!-- Add New Job Form -->
+        <form class="add-job-form">
+            <h2>Add New Job</h2>
+            <div class="form-group">
+                <label for="company">Company Name</label>
+                <input type="text" id="company" name="company" required>
+            </div>
+            <div class="form-group">
+                <label for="position">Position</label>
+                <input type="text" id="position" name="position" required>
+            </div>
+            <div class="form-group">
+                <label for="status">Status</label>
+                <select id="status" name="status" required>
+                    <option value="applied">Applied</option>
+                    <option value="interview">Interview</option>
+                    <option value="rejected">Rejected</option>
+                </select>
+            </div>
+            <div class="button-container">
+                <button type="submit">Add Job</button>
+                <button type="button">Cancel</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
